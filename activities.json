@@ -2,33 +2,294 @@
   {
     "id": 1,
     "theme": "クリスマス",
-    "title": "海外のクリスマス",
-    "description": "海外ではチキンを食べます。",
-    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/chicken.png",
-    "detailText": "アメリカやヨーロッパでは、クリスマスにローストチキンや七面鳥を家族で囲むのが定番です。\n日本のクリスマスケーキとは少し違う食文化を楽しんでみましょう。"
+    "title": "海外のクリスマス料理",
+    "description": "世界のクリスマスの食文化を知ろう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/christmas-food.png",
+    "detailText": "アメリカやヨーロッパでは、ローストターキーやローストチキンなどを家族で囲む文化があります。国によって異なるクリスマスの食卓を調べてみましょう。"
   },
   {
     "id": 2,
     "theme": "クリスマス",
-    "title": "聖地巡礼しよう",
-    "description": "丸の内のイルミネーションを見よう",
+    "title": "丸の内のイルミネーション",
+    "description": "街を彩るクリスマスの光を見に行こう",
     "imageUrl": "https://koya-cpu.github.io/4logActivity/images/illumination.png",
-    "detailText": "東京・丸の内仲通りでは、約1.2kmにわたってシャンパンゴールドのイルミネーションが輝きます。\n夕方17時頃から点灯が始まります。"
+    "detailText": "クリスマスシーズンの街は、たくさんのイルミネーションで彩られます。近くのイルミネーションスポットを訪れて、冬ならではの景色を写真に残してみましょう。"
   },
   {
     "id": 3,
-    "theme": "お正月",
-    "title": "初詣に行こう",
-    "description": "新年の願い事をしに出かけよう",
-    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/hatsumode.png",
-    "detailText": "年が明けたら近くの神社やお寺へ初詣に出かけてみましょう。おみくじを引いて今年の運勢を占うのもおすすめです。"
+    "theme": "クリスマス",
+    "title": "クリスマスマーケット巡り",
+    "description": "海外の冬の雰囲気を楽しもう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/christmas-market.png",
+    "detailText": "ヨーロッパではクリスマスの時期にマーケットが開かれます。木製の屋台やオーナメント、温かい飲み物など、海外のクリスマス文化を感じてみましょう。"
   },
   {
     "id": 4,
+    "theme": "クリスマス",
+    "title": "クリスマスツリーを飾ろう",
+    "description": "自分だけのクリスマスツリーを作ろう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/christmas-tree.png",
+    "detailText": "クリスマスツリーにオーナメントやライトを飾ってみましょう。色や飾り方を工夫して、自分らしいクリスマスの空間を作ってみてください。"
+  },
+  {
+    "id": 5,
+    "theme": "クリスマス",
+    "title": "クリスマスカードを贈ろう",
+    "description": "大切な人に感謝の気持ちを伝えよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/christmas-card.png",
+    "detailText": "家族や友達にクリスマスカードを書いてみましょう。普段はなかなか伝えられない感謝の気持ちを、季節のメッセージに込めて届けてみてください。"
+  },
+  {
+    "id": 6,
+    "theme": "クリスマス",
+    "title": "ジンジャーブレッドを作ろう",
+    "description": "海外の伝統的なお菓子に挑戦",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/gingerbread.png",
+    "detailText": "ヨーロッパやアメリカでは、クリスマスにジンジャーブレッドクッキーを作る文化があります。スパイスの香りを楽しみながら、好きな形に飾り付けてみましょう。"
+  },
+
+  {
+    "id": 7,
+    "theme": "お正月",
+    "title": "初詣に行こう",
+    "description": "新しい一年の始まりを感じよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/hatsumode.png",
+    "detailText": "年が明けたら神社やお寺へ初詣に出かけてみましょう。一年間の健康や目標を願いながら、日本の伝統的なお正月を体験してみてください。"
+  },
+  {
+    "id": 8,
+    "theme": "お正月",
+    "title": "おせち料理を知ろう",
+    "description": "料理に込められた意味を調べてみよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/osechi.png",
+    "detailText": "おせち料理には、黒豆や数の子、伊達巻など、それぞれに意味が込められています。料理の由来や願いを調べながら、日本の食文化に触れてみましょう。"
+  },
+  {
+    "id": 9,
+    "theme": "お正月",
+    "title": "書き初めをしよう",
+    "description": "新年の目標を文字にしてみよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/kakizome.png",
+    "detailText": "新年の始まりに、今年の目標や大切にしたい言葉を筆で書いてみましょう。一文字でも文章でも構いません。自分の一年を考えるきっかけにしてみてください。"
+  },
+  {
+    "id": 10,
+    "theme": "お正月",
+    "title": "初日の出を見よう",
+    "description": "新しい一年の最初の朝を迎えよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/first-sunrise.png",
+    "detailText": "元日の朝、初日の出を眺めてみましょう。空の色が少しずつ変化していく景色を楽しみながら、新しい一年の始まりを写真に残してみてください。"
+  },
+  {
+    "id": 11,
+    "theme": "お正月",
+    "title": "日本のお正月を海外と比べよう",
+    "description": "世界のお正月文化を発見しよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/new-year-world.png",
+    "detailText": "国によって新年の迎え方は異なります。スペインの12粒のブドウや、海外のカウントダウンなど、日本とは違う習慣を調べてみましょう。"
+  },
+  {
+    "id": 12,
+    "theme": "お正月",
+    "title": "福笑いに挑戦しよう",
+    "description": "昔ながらのお正月遊びを体験",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/fukuwarai.png",
+    "detailText": "福笑いは、目や鼻、口などのパーツを使って顔を完成させる日本の伝統的な遊びです。家族や友達と一緒に挑戦して、お正月の時間を楽しんでみましょう。"
+  },
+
+  {
+    "id": 13,
     "theme": "春",
     "title": "お花見スポット巡り",
-    "description": "満開の桜を見に行こう",
+    "description": "満開の桜を見に出かけよう",
     "imageUrl": "https://koya-cpu.github.io/4logActivity/images/sakura.png",
-    "detailText": "春といえばお花見です。お弁当を持って公園に出かけ、季節の移ろいを感じてみましょう。"
+    "detailText": "春といえばお花見です。公園や川沿いなどの桜スポットを訪れてみましょう。満開の桜だけでなく、散り始めた花びらの景色も写真に残してみてください。"
+  },
+  {
+    "id": 14,
+    "theme": "春",
+    "title": "春の花を探そう",
+    "description": "身近な場所で春の訪れを見つけよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/spring-flowers.png",
+    "detailText": "チューリップや菜の花、ネモフィラなど、春にはさまざまな花が咲きます。いつもの道を歩きながら、春にしか出会えない景色を探してみましょう。"
+  },
+  {
+    "id": 15,
+    "theme": "春",
+    "title": "春のピクニック",
+    "description": "暖かな春の日差しを楽しもう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/spring-picnic.png",
+    "detailText": "暖かくなってきたら、お弁当や飲み物を持って公園へ出かけてみましょう。自然の中でゆっくり過ごしながら、春の空気を感じてみてください。"
+  },
+  {
+    "id": 16,
+    "theme": "春",
+    "title": "新しい季節の始まりを記録しよう",
+    "description": "春に見つけた変化を写真に残そう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/spring-moments.png",
+    "detailText": "春は新しい生活が始まる季節です。新しい景色や身の回りの小さな変化を写真に撮って、自分だけの春の記録を作ってみましょう。"
+  },
+  {
+    "id": 17,
+    "theme": "春",
+    "title": "春の旬の食べ物を味わおう",
+    "description": "季節ならではの味覚を楽しもう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/spring-food.png",
+    "detailText": "春には、たけのこやいちご、春キャベツなど旬の食材があります。季節の食材を一つ選んで、春ならではの味を楽しんでみましょう。"
+  },
+  {
+    "id": 18,
+    "theme": "春",
+    "title": "イースターの文化を知ろう",
+    "description": "海外の春のお祭りを発見しよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/easter.png",
+    "detailText": "イースターはキリスト教に由来する春の祝祭です。カラフルなイースターエッグやエッグハントなど、海外の文化やその意味について調べてみましょう。"
+  },
+
+  {
+    "id": 19,
+    "theme": "夏",
+    "title": "夏祭りに行こう",
+    "description": "日本の夏の雰囲気を体験しよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/summer-festival.png",
+    "detailText": "夏祭りには、屋台や盆踊り、提灯など夏ならではの風景があります。地域のお祭りを訪れて、日本の夏の文化を写真に残してみましょう。"
+  },
+  {
+    "id": 20,
+    "theme": "夏",
+    "title": "花火大会を楽しもう",
+    "description": "夏の夜空に広がる花火を見よう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/fireworks.png",
+    "detailText": "夏の夜空を彩る花火は、日本の夏を代表する風物詩です。花火の色や形、音など、その場でしか味わえない夏の景色を楽しみましょう。"
+  },
+  {
+    "id": 21,
+    "theme": "夏",
+    "title": "海辺の景色を記録しよう",
+    "description": "夏の海で季節を感じよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/summer-beach.png",
+    "detailText": "夏の海へ出かけて、青い空や波の音、砂浜の景色を楽しんでみましょう。時間によって変わる海の色にも注目して、夏の思い出を残してみてください。"
+  },
+  {
+    "id": 22,
+    "theme": "夏",
+    "title": "風鈴の音を楽しもう",
+    "description": "日本の夏の音を感じてみよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/wind-bell.png",
+    "detailText": "風鈴は、風が吹くたびに涼しげな音を奏でる日本の夏の風物詩です。風鈴の音を聞きながら、視覚だけではない夏の楽しみ方を発見してみましょう。"
+  },
+  {
+    "id": 23,
+    "theme": "夏",
+    "title": "夏の星空を観察しよう",
+    "description": "夜空に広がる星を探してみよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/summer-stars.png",
+    "detailText": "夏の夜は、星空を眺める絶好の機会です。夏の大三角や天の川など、季節を代表する星を探してみましょう。"
+  },
+  {
+    "id": 24,
+    "theme": "夏",
+    "title": "世界の夏の過ごし方を調べよう",
+    "description": "国によって違う夏の文化を知ろう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/world-summer.png",
+    "detailText": "世界にはさまざまな夏の過ごし方があります。北欧の白夜や海外のビーチ文化など、日本とは違う夏の楽しみ方を調べてみましょう。"
+  },
+
+  {
+    "id": 25,
+    "theme": "秋",
+    "title": "紅葉スポットを巡ろう",
+    "description": "赤や黄色に染まる秋の景色を見よう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/autumn-leaves.png",
+    "detailText": "秋になると木々の葉が赤や黄色に色づきます。公園や山などを訪れて、季節によって変わる自然の色を楽しんでみましょう。"
+  },
+  {
+    "id": 26,
+    "theme": "秋",
+    "title": "秋の味覚を楽しもう",
+    "description": "旬の食べ物を味わってみよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/autumn-food.png",
+    "detailText": "秋には、栗やさつまいも、きのこ、柿などの旬の食材があります。秋ならではの味覚を探して、季節の変化を食べ物から感じてみましょう。"
+  },
+  {
+    "id": 27,
+    "theme": "秋",
+    "title": "ハロウィンを楽しもう",
+    "description": "海外から広がった秋のお祭りを体験",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/halloween.png",
+    "detailText": "ハロウィンは、ヨーロッパの伝統にルーツを持つお祭りです。かぼちゃのランタンや仮装など、国や地域によって異なる楽しみ方を調べてみましょう。"
+  },
+  {
+    "id": 28,
+    "theme": "秋",
+    "title": "秋の夕暮れを撮影しよう",
+    "description": "季節によって変わる空の色を残そう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/autumn-sunset.png",
+    "detailText": "秋の夕暮れは、空が美しい色に染まることがあります。いつもの場所から空を眺めて、季節を感じる一枚を撮影してみましょう。"
+  },
+  {
+    "id": 29,
+    "theme": "秋",
+    "title": "どんぐりや落ち葉を探そう",
+    "description": "自然の中に秋の小さな発見を見つけよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/acorns.png",
+    "detailText": "公園や森を歩いて、どんぐりや色づいた落ち葉を探してみましょう。身近な自然の変化に目を向けることで、秋の訪れを感じられます。"
+  },
+  {
+    "id": 30,
+    "theme": "秋",
+    "title": "世界の収穫祭を知ろう",
+    "description": "秋の実りを祝う文化を発見しよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/harvest-festival.png",
+    "detailText": "世界には、収穫を祝うさまざまなお祭りがあります。アメリカの感謝祭やヨーロッパの収穫祭など、食べ物と文化のつながりを調べてみましょう。"
+  },
+
+  {
+    "id": 31,
+    "theme": "冬",
+    "title": "雪景色を探しに行こう",
+    "description": "冬ならではの白い景色を見つけよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/snow-landscape.png",
+    "detailText": "冬は、地域によって雪が降り、街や自然の景色が大きく変わります。雪が積もった場所や冬の風景を訪れて、季節の違いを感じてみましょう。"
+  },
+  {
+    "id": 32,
+    "theme": "冬",
+    "title": "温かい冬の飲み物を楽しもう",
+    "description": "寒い日にぴったりの一杯を見つけよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/hot-drinks.png",
+    "detailText": "冬には、ホットココアやホットチョコレート、温かい紅茶などがよく楽しまれます。お気に入りの飲み物を見つけて、冬のひとときを過ごしてみましょう。"
+  },
+  {
+    "id": 33,
+    "theme": "冬",
+    "title": "冬至について知ろう",
+    "description": "一年で昼が最も短い日を学ぼう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/winter-solstice.png",
+    "detailText": "冬至は、一年の中で昼の時間が最も短くなる日です。日本では柚子湯に入ったり、かぼちゃを食べたりする風習があります。その由来を調べてみましょう。"
+  },
+  {
+    "id": 34,
+    "theme": "冬",
+    "title": "冬の星空を観察しよう",
+    "description": "澄んだ夜空に輝く星を見つけよう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/winter-stars.png",
+    "detailText": "冬は空気が澄み、星がきれいに見えることがあります。オリオン座や冬の大三角など、冬を代表する星座を探してみましょう。"
+  },
+  {
+    "id": 35,
+    "theme": "冬",
+    "title": "世界の冬の過ごし方を知ろう",
+    "description": "寒い季節の文化を世界から学ぼう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/world-winter.png",
+    "detailText": "国によって冬の過ごし方は異なります。北欧の冬の暮らしや、カナダの雪の文化などを調べて、世界の冬を感じてみましょう。"
+  },
+  {
+    "id": 36,
+    "theme": "冬",
+    "title": "一年の思い出を振り返ろう",
+    "description": "今年出会った季節の景色を見返そう",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/year-memories.png",
+    "detailText": "一年間に撮影した写真を見返してみましょう。春の桜、夏の海、秋の紅葉、冬の景色。それぞれの季節で出会った思い出を振り返り、新しい一年につなげてみてください。"
   }
 ]
