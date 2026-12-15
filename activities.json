@@ -2,15 +2,15 @@
   {
     "id": 1,
     "theme": "クリスマス",
-    "title": "海外のクリスマス料理",
+    "title": "海外のクリスマス",
     "description": "世界のクリスマスの食文化を知ろう",
-    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/christmas-food.png",
+    "imageUrl": "https://koya-cpu.github.io/4logActivity/images/chicken.png",
     "detailText": "アメリカやヨーロッパでは、ローストターキーやローストチキンなどを家族で囲む文化があります。国によって異なるクリスマスの食卓を調べてみましょう。"
   },
   {
     "id": 2,
     "theme": "クリスマス",
-    "title": "丸の内のイルミネーション",
+    "title": "丸の内の巡礼",
     "description": "街を彩るクリスマスの光を見に行こう",
     "imageUrl": "https://koya-cpu.github.io/4logActivity/images/illumination.png",
     "detailText": "クリスマスシーズンの街は、たくさんのイルミネーションで彩られます。近くのイルミネーションスポットを訪れて、冬ならではの景色を写真に残してみましょう。"
@@ -18,7 +18,7 @@
   {
     "id": 3,
     "theme": "クリスマス",
-    "title": "クリスマスマーケット巡り",
+    "title": "クリスマスマーケット",
     "description": "海外の冬の雰囲気を楽しもう",
     "imageUrl": "https://koya-cpu.github.io/4logActivity/images/christmas-market.png",
     "detailText": "ヨーロッパではクリスマスの時期にマーケットが開かれます。木製の屋台やオーナメント、温かい飲み物など、海外のクリスマス文化を感じてみましょう。"
@@ -26,7 +26,7 @@
   {
     "id": 4,
     "theme": "クリスマス",
-    "title": "クリスマスツリーを飾ろう",
+    "title": "ツリーを飾ろう",
     "description": "自分だけのクリスマスツリーを作ろう",
     "imageUrl": "https://koya-cpu.github.io/4logActivity/images/christmas-tree.png",
     "detailText": "クリスマスツリーにオーナメントやライトを飾ってみましょう。色や飾り方を工夫して、自分らしいクリスマスの空間を作ってみてください。"
@@ -34,7 +34,7 @@
   {
     "id": 5,
     "theme": "クリスマス",
-    "title": "クリスマスカードを贈ろう",
+    "title": "カードを贈ろう",
     "description": "大切な人に感謝の気持ちを伝えよう",
     "imageUrl": "https://koya-cpu.github.io/4logActivity/images/christmas-card.png",
     "detailText": "家族や友達にクリスマスカードを書いてみましょう。普段はなかなか伝えられない感謝の気持ちを、季節のメッセージに込めて届けてみてください。"
